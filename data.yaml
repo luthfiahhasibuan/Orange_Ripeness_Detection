@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['jeruk matang', 'jeruk mentah', 'jeruk setengah matang']
+
+roboflow:
+  workspace: tugas-mata-kuliah-deep-learning
+  project: buah-jeruk-ufe2l
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/tugas-mata-kuliah-deep-learning/buah-jeruk-ufe2l/dataset/1
